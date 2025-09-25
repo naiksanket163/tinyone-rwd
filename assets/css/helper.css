@@ -1,0 +1,23 @@
+
+ul,ol{
+	list-style:none;
+}
+
+
+.headeing-pri{
+	color:#010101;
+	font-size:32px;
+	font-weight:bold;
+	margin-bottom:25px;
+}
+
+.headeing-sec{
+	font-size:22px;
+	color:#313841;
+	font-weight:400;
+	margin-bottom:20px;
+}
+
+.w-100{
+	width:100%;
+}
